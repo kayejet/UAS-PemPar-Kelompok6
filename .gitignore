@@ -1,0 +1,21 @@
+﻿# Python & virtual environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data mentah DILARANG di-commit; hanya manifest yang boleh!
+*.npy
+*.npz
+*.pkl
+data/verified/*
+!data/verified/*/
+!data/verified/**/dataset_manifest.json
+verified/*
+!verified/*/
+!verified/**/dataset_manifest.json
