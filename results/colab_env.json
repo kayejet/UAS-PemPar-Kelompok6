@@ -1,0 +1,12 @@
+{
+  "gpu_name": "Tesla T4",
+  "vram_gb": 14.56,
+  "cuda_runtime": 13000,
+  "cupy": "14.0.1",
+  "numpy": "2.4.6",
+  "python": "3.13.18",
+  "gil_aktif": true,
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "vcpu": 2,
+  "ram_gb": 12.7
+}
