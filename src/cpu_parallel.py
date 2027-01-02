@@ -9,6 +9,9 @@ for _v in (
 ):
     os.environ.setdefault(_v, "1")
 
+# Izinkan p=8 di mesin dengan thread logis < 8 (harus diset sebelum import numba).
+os.environ.setdefault("NUMBA_NUM_THREADS", "8")
+
 import numba
 import numpy as np
 from numba import njit, prange
